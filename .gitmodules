@@ -1,0 +1,11 @@
+[submodule "external/SAM2"]
+	path = external/SAM2
+	url = https://github.com/facebookresearch/segment-anything-2.git
+
+[submodule "external/CutLER"]
+	path = external/CutLER
+	url = https://github.com/lilianchs/CutLER.git
+
+[submodule "external/ProMERGE"]
+	path = external/ProMERGE
+	url = https://github.com/facebookresearch/ProMerge
